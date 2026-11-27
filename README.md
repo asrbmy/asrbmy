@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ajit 👋
+# Hi, I'm  AJIT Singh Rathore  👋
 ### a.k.a. **ASRBMY**
 
 **Cyber Security · Artificial Intelligence · Robotics**
